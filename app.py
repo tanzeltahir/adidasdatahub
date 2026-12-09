@@ -29,7 +29,7 @@ import hub_data as hd
 ROOT = Path(__file__).parent
 TEMPLATE = ROOT / "templates" / "report.html"
 
-st.set_page_config(page_title="Adidas A&G Master Data Hub", page_icon="🔷", layout="wide",
+st.set_page_config(page_title="Adidas A&G Master Data Hub", page_icon=str(ROOT / "logo.png"), layout="wide",
                    initial_sidebar_state="collapsed")
 st.markdown(
     """<style>
